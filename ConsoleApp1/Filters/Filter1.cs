@@ -2,24 +2,33 @@
 //("clean" middle is ‘e’, "what" middle is ‘ha’, "currently" middle is ‘e’ and should be filtered, "the", "rather" 
 public class Filter1:IFilter
 {
-    string[] vowels = new string[] {'a','e','i','o','u' };
+    char[] vowels = new char[] {'a','e','i','o','u' };
     public bool ApplyFilter(string word)
     {
         string middle = string.Empty;
         if(word.Length%2 == 0)
         {
             middle = word.Substring(word.Length/2 - 1, 1);
+            if (vowels.Contains(middle[0])){
+                return true;
+            }
+            else
+            {
+                return false;
+            }
         }
         else
         {
             middle = word.Substring(word.Length/2, 2);
-        }
 
-        if(vowels.Contains(middle.ToArray()))
-        {
-            return true;
+            if (vowels.Contains(middle[0]) || vowels.Contains(middle[1]))
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
         }
-
-        return false;
     }
 }

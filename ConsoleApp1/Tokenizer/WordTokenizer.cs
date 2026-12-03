@@ -1,16 +1,22 @@
+using System.Text.RegularExpressions;
+
 public class WordTokenizer
 {
+    string[] wordsPerLine;
+    int wordInLine = 0;
     public WordTokenizer(string line)
     {
-
+        wordsPerLine = Regex.Split(line, @"\W+|.,");
+        wordInLine = 0;
     }
 
     public string GetNextWord()
     {
-        throw new NotImplementedException();
+        return wordsPerLine[wordInLine++];
     }
     public bool IsPunctuation()
     {
-        throw new NotImplementedException();
+        return false;
+        //throw new NotImplementedException();
     }
 }

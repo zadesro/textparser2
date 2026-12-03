@@ -14,7 +14,7 @@ public class Reader : IDisposable
 
     public bool IsEof()
     {
-        return sr.Peek() >= 0;
+        return sr.Peek() == 0;
     }
 
     public void Dispose()
