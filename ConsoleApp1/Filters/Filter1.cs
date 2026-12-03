@@ -5,7 +5,6 @@ public class Filter1:IFilter
     char[] vowels = new char[] {'a','e','i','o','u' };
     public bool RemoveWord(string word)
     {
-
         string middle = string.Empty;
         if(word.Length%2 == 0)
         {
