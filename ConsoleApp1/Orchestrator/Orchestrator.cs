@@ -6,9 +6,16 @@ public class Orchestrator
         Filter1 filter1 = new Filter1();
         Filter2 filter2 = new Filter2();
         Filter3 filter3 = new Filter3();
+        int lineCounter = 0;
         do
         {
             string line = reader.ReadLine();
+            lineCounter ++;
+            if(line == null)
+            {
+                break;
+            }
+
             WordTokenizer tokenizer = new WordTokenizer(line);
             var word = tokenizer.GetNextWord();
 

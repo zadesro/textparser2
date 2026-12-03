@@ -12,7 +12,14 @@ public class WordTokenizer
 
     public string GetNextWord()
     {
-        return wordsPerLine[wordInLine++];
+        if(wordInLine<wordsPerLine.Count())
+        {
+          return wordsPerLine[wordInLine++];
+        }
+        else
+        {
+            return null;
+        }
     }
     public bool IsPunctuation()
     {
