@@ -26,7 +26,7 @@ public class Orchestrator
                 }
 
                 //implementare mai buna, dar hai sa incep asa.. . filtrele trebuie sa fie injectate
-                if (!filter1.ApplyFilter(word) && !filter2.ApplyFilter(word) && !filter3.ApplyFilter(word))
+                if (!filter1.RemoveWord(word) && !filter2.RemoveWord(word) && !filter3.RemoveWord(word))
                 {
                     Console.Write(word);
                 }

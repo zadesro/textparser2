@@ -3,7 +3,7 @@ public class Filter3:IFilter
 
 {
     const string simbol = "t";
-    public bool ApplyFilter(string word)
+    public bool RemoveWord(string word)
     {
         if(word.Contains(simbol))
         {

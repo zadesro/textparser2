@@ -1,4 +1,4 @@
 public interface IFilter
 {
-    public bool ApplyFilter(string word);
+    public bool RemoveWord(string word);
 }

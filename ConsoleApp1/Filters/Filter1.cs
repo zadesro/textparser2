@@ -3,8 +3,9 @@
 public class Filter1:IFilter
 {
     char[] vowels = new char[] {'a','e','i','o','u' };
-    public bool ApplyFilter(string word)
+    public bool RemoveWord(string word)
     {
+
         string middle = string.Empty;
         if(word.Length%2 == 0)
         {
@@ -19,6 +20,18 @@ public class Filter1:IFilter
         }
         else
         {
+            if(word.Length==1)
+            {
+                if (vowels.Contains(word[0]))
+                {
+                    return true;
+                }
+                else
+                {
+                    return false;
+                }
+            }
+            
             middle = word.Substring(word.Length/2, 2);
 
             if (vowels.Contains(middle[0]) || vowels.Contains(middle[1]))
