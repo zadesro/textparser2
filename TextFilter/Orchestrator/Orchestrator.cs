@@ -1,15 +1,10 @@
-using ConsoleApp1.Filters;
+using TextFilter.Filters;
 
 public class Orchestrator
 {
-    public Orchestrator(string filePath)
+    public Orchestrator(string filePath, FilterComposition filterComposition)
     {
         Reader reader = new Reader(filePath);
-
-        FilterComposition filterComposition = new FilterComposition();
-        filterComposition.AddFilter(new Filter1());
-        filterComposition.AddFilter(new Filter2());
-        filterComposition.AddFilter(new Filter3());
 
         do
         {
@@ -38,7 +33,7 @@ public class Orchestrator
                 if (filterComposition.Execute(word))
                 {
                     Console.Write(word);
-                    //TODO : add the correct spacing
+                    //TODO : add the correct punctuation instead of space
                     Console.Write(" ");
                 }
                 word = tokenizer.GetNextWord();

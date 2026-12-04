@@ -1,6 +1,6 @@
-﻿namespace ConsoleApp1.Filters
+﻿namespace TextFilter.Filters
 {
-    internal class FilterComposition
+    public class FilterComposition
     {
         List<IFilter> filters = new List<IFilter>();
         public void AddFilter(IFilter filter)

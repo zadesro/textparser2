@@ -11,4 +11,10 @@
     <ProjectReference Include="..\TextFilter\TextFilter.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="InputData\Input.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
