@@ -6,10 +6,9 @@ public class Reader : IDisposable
         sr = new StreamReader(filePath);
     }
 
-    public string ReadLine()
+    public string? ReadLine()
     {
-        var line = sr.ReadLine();
-        return line;
+        return sr.ReadLine();
     }
 
     public bool IsEof()

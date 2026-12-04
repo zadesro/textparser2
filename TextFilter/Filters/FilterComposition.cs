@@ -9,7 +9,6 @@
         }
         public bool Execute(string word)
         {
-            bool result;
             foreach (IFilter f in filters)
             {
                 if (f.RemoveWord(word))

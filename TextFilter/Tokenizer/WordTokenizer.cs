@@ -10,7 +10,7 @@ public class WordTokenizer
         wordInLine = 0;
     }
 
-    public string GetNextWord()
+    public string? GetNextWord()
     {
         if(wordInLine<wordsPerLine.Count())
         {
