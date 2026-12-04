@@ -1,4 +1,5 @@
 <Solution>
-  <Project Path="../TestProject/TestProject.csproj" Id="1dd2db37-ab3b-446b-81f7-4b44905ed54e" />
   <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="TestProject/TestProject.csproj" Id="220e5229-cf9c-4ecd-a218-3fa41d879c1b" />
+  <Project Path="TextFilter/TextFilter.csproj" Id="c38bdeb8-7dd7-441a-98aa-401537ca0b95" />
 </Solution>
