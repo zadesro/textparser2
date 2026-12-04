@@ -1,5 +1,4 @@
-﻿using System.Timers;
-using TextFilter.Filters;
+﻿using TextFilter.Filters;
 using NSubstitute;
 
 namespace TestProject.FilterTests
@@ -13,8 +12,7 @@ namespace TestProject.FilterTests
             filterComposition.AddFilter(new Filter1());
             var orchestrator = new Orchestrator(@"dummy.txt", filterComposition);
 
-            var x = filterComposition.Received(1).Execute(" ");
+            filterComposition.Received(1).Execute(" ");
         }
-
     }
 }

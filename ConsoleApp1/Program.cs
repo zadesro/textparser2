@@ -1,5 +1,4 @@
-﻿using System;
-using TextFilter.Filters;
+﻿using TextFilter.Filters;
 internal static class Program
 {
     private static void Main(string[] args)
